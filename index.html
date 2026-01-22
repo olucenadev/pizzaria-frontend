@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bella Italia — Pizzaria Artesanal</title>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="navbar">
+    <div class="container navbar-content">
+      <div class="logo">🍕 Bella Italia</div>
+      <nav class="nav-menu">
+        <a href="#menu" class="nav-link">Cardápio</a>
+        <a href="#about" class="nav-link">Sobre</a>
+        <a href="#contact" class="nav-link">Contato</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle">🌙</button>
+        <button class="cart-btn" id="cartBtn">🛒 <span id="cartCount">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1 class="hero-title">Bem-vindo à Bella Italia</h1>
+      <p class="hero-subtitle">A melhor pizza artesanal da cidade, feita com ingredientes frescos e receita tradicional</p>
+      <button class="cta-btn">Peça Agora</button>
+    </div>
+    <div class="hero-image">🍕</div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="menu-section">
+    <div class="container">
+      <h2>Nosso Cardápio</h2>
+      <p class="section-subtitle">Escolha entre nossas deliciosas pizzas</p>
+
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">Todas</button>
+        <button class="filter-btn" data-filter="tradicional">Tradicionais</button>
+        <button class="filter-btn" data-filter="gourmet">Gourmet</button>
+        <button class="filter-btn" data-filter="especial">Especiais</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <!-- Pizzas serão renderizadas aqui via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <h2>Sobre Nós</h2>
+      <div class="about-grid">
+        <div class="about-content">
+          <h3>Tradição desde 1995</h3>
+          <p>Somos uma pequena pizzaria de bairro com grande coração. Há mais de 25 anos preparamos pizzas com a melhor qualidade, usando apenas ingredientes importados da Itália.</p>
+          <p>Nossa missão é levar a autenticidade e o sabor da pizza italiana para sua mesa, com um toque de aconchego e tradição.</p>
+        </div>
+        <div class="about-image">🇮🇹</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <h2>Entre em Contato</h2>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="contact-icon">📍</div>
+          <h4>Localização</h4>
+          <p>Rua das Flores, 123<br />São Paulo, SP</p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">📞</div>
+          <h4>Telefone</h4>
+          <p>(11) 3456-7890</p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">🕐</div>
+          <h4>Horário</h4>
+          <p>Seg-Qui: 18h-23h<br />Sex-Dom: 18h-00h</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart Modal -->
+  <div id="cartModal" class="modal hidden">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Seu Carrinho</h3>
+        <button class="modal-close">&times;</button>
+      </div>
+      <div id="cartItems" class="cart-items">
+        <!-- Itens do carrinho aqui -->
+      </div>
+      <div class="cart-total">
+        <strong>Total:</strong> R$ <span id="cartTotalPrice">0.00</span>
+      </div>
+      <button class="btn-primary">Finalizar Pedido</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Bella Italia Pizzaria. Feito com ❤️ e 🍕</p>
+  </footer>
+</body>
+</html>
